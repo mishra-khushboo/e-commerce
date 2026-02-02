@@ -43,7 +43,7 @@ Amazon-Clone/
 1. **Clone this repository**
 
    ```bash
-   git clone https://github.com/your-username/e-commerce.git
+   git clone https://github.com/your-username/amazon-home.git
    cd e-commerce
    ```
 
