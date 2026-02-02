@@ -44,7 +44,7 @@ Amazon-Clone/
 
    ```bash
    git clone https://github.com/your-username/amazon-home.git
-   cd e-commerce
+   cd amazon-home
    ```
 
 2. **Open `index.html` in your browser**
